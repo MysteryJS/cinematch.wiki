@@ -1,4 +1,7 @@
 # Content
+1. [Movie APIs](#Movie-APIs)
+2. [AI-APIs](#AI-APIs)
+3. [Others](#Others)
 
 ## Movie APIs
 - [OMDB](https://www.omdbapi.com/) — Fetches detailed movie data.
