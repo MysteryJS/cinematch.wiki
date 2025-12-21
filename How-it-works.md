@@ -1,3 +1,8 @@
+# Content
+1. [Fronted](#Frontend)
+2. [Backend](#Backend)
+3. [Database](#Database)
+4. [AI Features](#AI-Features)
 
 ## Frontend
 The frontend is build using:
@@ -20,7 +25,7 @@ User data is securely stored within the container’s local volume, leveraging:
 - **Postgres**
 - **Java JPA**
 
-## AI features
+## AI Features
 Each AI-powered feature is backed by a dedicated model. Relevant datasets are detailed in the main README. Technologies used include:
 - **Python**
 - **Flask**
